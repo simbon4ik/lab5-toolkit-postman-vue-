@@ -1,0 +1,54 @@
+PS C:\Users\Vanq\Desktop\Учеба\Фронт\Лаб 5\toolkit and postman> npm run start:local
+
+> lab5@1.0.0 start:local
+> webpack serve --env env=local --mode development
+
+◇ injected env (3) from .env.local // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: http://localhost:8080/, http://[::1]:8080/
+<i> [webpack-dev-server] On Your Network (IPv4): http://172.22.64.1:8080/
+<i> [webpack-dev-server] Content not from webpack is served from 'C:\Users\Vanq\Desktop\Учеба\Фронт\Лаб 5\toolkit and postman\dist' directory
+asset main.js 3.74 MiB [emitted] (name: main)
+asset node_modules_pixi_js_lib_environment-browser_browserAll_mjs.main.js 8.95 KiB [emitted]
+asset node_modules_pixi_js_lib_environment-webworker_webworkerAll_mjs.main.js 3.4 KiB [emitted]
+orphan modules 51.6 KiB [orphan] 64 modules
+runtime modules 31.1 KiB 14 modules
+modules by path ./node_modules/pixi.js/lib/ 2.04 MiB 624 modules
+modules by path ./node_modules/axios/lib/ 117 KiB 49 modules
+modules by path ./node_modules/webpack-dev-server/client/ 90.2 KiB 8 modules
+modules by path ./node_modules/@xmldom/xmldom/lib/*.js 150 KiB 6 modules
+modules by path ./node_modules/webpack/hot/*.js 5.56 KiB 4 modules
+modules by path ./node_modules/eventemitter3/ 9.02 KiB 2 modules
+modules by path ./node_modules/@pixi/colord/ 9.18 KiB 2 modules
+modules by path ./node_modules/ismobilejs/esm/*.js 4.39 KiB
+  ./node_modules/ismobilejs/esm/index.js 99 bytes [built] [code generated]
+  ./node_modules/ismobilejs/esm/isMobile.js 4.29 KiB [built] [code generated]
++ 6 modules
+webpack 5.106.2 compiled successfully in 1917 ms
+
+
+PS C:\Users\Vanq\Desktop\Учеба\Фронт\Лаб 5\toolkit and postman> npm run build:dev
+
+> lab5@1.0.0 build:dev
+> webpack --env env=dev --mode development
+
+◇ injected env (3) from .env.dev // tip: ⌁ auth for agents [www.vestauth.com]
+asset main.js 3.58 MiB [emitted] (name: main)
+asset node_modules_pixi_js_lib_environment-browser_browserAll_mjs.main.js 8.95 KiB [emitted]
+asset node_modules_pixi_js_lib_environment-webworker_webworkerAll_mjs.main.js 3.4 KiB [emitted]
+orphan modules 51.6 KiB [orphan] 64 modules
+runtime modules 6.79 KiB 9 modules
+modules by path ./node_modules/pixi.js/lib/ 2.04 MiB 624 modules
+modules by path ./node_modules/axios/lib/ 117 KiB 49 modules
+modules by path ./node_modules/@xmldom/xmldom/lib/*.js 150 KiB 6 modules
+modules by path ./node_modules/eventemitter3/ 9.02 KiB
+  ./node_modules/eventemitter3/index.mjs 91 bytes [built] [code generated]
+  ./node_modules/eventemitter3/index.js 8.93 KiB [built] [code generated]
+modules by path ./node_modules/@pixi/colord/ 9.18 KiB
+  ./node_modules/@pixi/colord/index.mjs 5.73 KiB [built] [code generated]
+  ./node_modules/@pixi/colord/plugins/names.mjs 3.45 KiB [built] [code generated]
+modules by path ./node_modules/ismobilejs/esm/*.js 4.39 KiB
+  ./node_modules/ismobilejs/esm/index.js 99 bytes [built] [code generated]
+  ./node_modules/ismobilejs/esm/isMobile.js 4.29 KiB [built] [code generated]
++ 4 modules
+webpack 5.106.2 compiled successfully in 1932 ms

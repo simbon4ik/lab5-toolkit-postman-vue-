@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Vue Кликер</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div>Число тыков: {{ count }}</div>
+        <button v-on:click="onClick">Увеличить счетчик!</button>
+    </div>
+
+    <script>
+        const { createApp, ref } = Vue;
+        createApp({
+            setup() {
+                const count = ref(0);
+                const onClick = () => {
+                    count.value++;
+                };
+                return {
+                    count,
+                    onClick
+                }
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>
